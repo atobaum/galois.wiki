@@ -1,0 +1,1 @@
+* Zettel: Atomic self-contained note
